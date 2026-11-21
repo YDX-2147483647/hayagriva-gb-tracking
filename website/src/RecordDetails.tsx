@@ -171,6 +171,7 @@ const SPECIAL_CASES = {
   'main (5a71313)': '2026-05-26',
   'main (79a4cc3)': '2026-05-26',
   'main (546c7c7)': '2026-05-26',
+  'main (762b140)': '2026-05-26',
 }
 function getSpecialCaseVersion(recordLabel: string): string | null {
   const target = recordLabel.replaceAll('\n', ' ')
@@ -220,7 +221,7 @@ function SpecialCases({
             <td>en dash 与 hyphen minus 的区别（可能是citeproc-js不对？）</td>
           </tr>
           {SPECIAL_CASES['main (292b880)'] <= v &&
-            v <= SPECIAL_CASES['main (546c7c7)'] && (
+            v <= SPECIAL_CASES['main (762b140)'] && (
               <tr>
                 <td>[24]</td>
                 <td>lang + case</td>

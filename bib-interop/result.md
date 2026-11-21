@@ -1,6 +1,6 @@
 # 测试结果
 
-针对 [Hayagriva v0.10.1 (2026-06-14)](https://github.com/typst/hayagriva/releases/tag/v0.10.1)。
+针对 [Hayagriva v0.10.1-34-g762b140 (2026-11-19)](http://github.com/typst/hayagriva/tree/762b140bc3b89f6985ed560643c46a3e09cd9862)。
 
 ## 确实存在的问题
 
@@ -444,6 +444,8 @@ GB/T 7714—2015 曾要求「必要时，可采用双语著录」，不过 GB/T 
 
 ### 丢失`eid`
 
+<details><summary>已于 Hayagriva 开发版修复</summary>
+
 > [§2.2.2 Data Fields — `biblatex.pdf`][biblatex-2.2.2]
 >
 > `eid` field (literal)
@@ -464,10 +466,14 @@ GB/T 7714—2015 曾要求「必要时，可采用双语著录」，不过 GB/T 
 ```
 
 ```typst
-#assert("serial-number" not in converted) // 当前情况
+#assert.eq(converted.serial-number.serial, "giad067") // v0.10.1-33-g4f4364f 以来情况
 ```
 
 `eid`一般用`pages`即可，其实该出版商网站也把`giad067`导出为`pages`而非`eid`，故忽略。
+
+参见 [BibLaTeX import: `eid` (article number) is dropped · Issue #539 · typst/hayagriva](https://github.com/typst/hayagriva/issues/539)、[Map eid to serial number by Drodt · Pull Request #544 · typst/hayagriva](https://github.com/typst/hayagriva/pull/544)。
+
+</details>
 
 ### 丢失`keywords`、`sortkey`、`key`
 
