@@ -95,7 +95,7 @@ function DiffCountsTable({
             <th align="right" className="text-right">
               差异
             </th>
-            <th align="right" className="text-nowrap text-right">
+            <th align="right" className="text-right text-nowrap">
               总数量 ≈ 总占比
             </th>
             <th className="min-w-[14em]">解释</th>
@@ -107,7 +107,7 @@ function DiffCountsTable({
               <td align="right" className="text-right">
                 {key === 'Unknown' ? '其它' : key}
               </td>
-              <td align="right" className="text-nowrap text-right">
+              <td align="right" className="text-right text-nowrap">
                 {count} ≈ {((count / total) * 100).toFixed(0)}%
               </td>
               <td>{descriptions[key as keyof typeof descriptions]}</td>
@@ -172,6 +172,10 @@ const SPECIAL_CASES = {
   'main (79a4cc3)': '2026-05-26',
   'main (546c7c7)': '2026-05-26',
   'main (762b140)': '2026-05-26',
+  'main (40899e0)': '2026-05-26',
+
+  // In 2026-05-26 → 2027-01-01, the special cases did not change, although other entries did.
+  'main (0ae24f5)': '2027-01-01',
 }
 function getSpecialCaseVersion(recordLabel: string): string | null {
   const target = recordLabel.replaceAll('\n', ' ')
@@ -221,7 +225,7 @@ function SpecialCases({
             <td>en dash 与 hyphen minus 的区别（可能是citeproc-js不对？）</td>
           </tr>
           {SPECIAL_CASES['main (292b880)'] <= v &&
-            v <= SPECIAL_CASES['main (762b140)'] && (
+            v <= SPECIAL_CASES['main (0ae24f5)'] && (
               <tr>
                 <td>[24]</td>
                 <td>lang + case</td>

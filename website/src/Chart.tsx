@@ -12,9 +12,7 @@ import {
 import * as echarts from 'echarts/core'
 import { UniversalTransition } from 'echarts/features'
 import { CanvasRenderer } from 'echarts/renderers'
-// Vite 8 requires this undocumented export.
-// https://github.com/hustcc/echarts-for-react/issues/619
-import ReactEChartsCore from 'echarts-for-react/esm/core'
+import ReactEChartsCore from 'echarts-for-react/lib/core'
 import { type JSX, useRef } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import type { Category, HistoryRecord } from './types'
