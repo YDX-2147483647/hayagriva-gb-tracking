@@ -6,7 +6,7 @@ build-backend = "maturin"
 dev = [
     "click>=8.5.1",
     "csl-sanitizer[cli]",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "regex>=2026.12.19",
     "tomlkit>=0.15.3",
 ]
