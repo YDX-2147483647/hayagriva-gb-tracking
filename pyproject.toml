@@ -7,7 +7,7 @@ dev = [
     "click>=8.4.1",
     "csl-sanitizer[cli]",
     "httpx>=0.28.1",
-    "regex>=2026.5.9",
+    "regex>=2026.12.19",
     "tomlkit>=0.15.0",
 ]
 
