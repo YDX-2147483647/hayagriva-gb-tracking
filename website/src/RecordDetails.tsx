@@ -95,7 +95,7 @@ function DiffCountsTable({
             <th align="right" className="text-right">
               差异
             </th>
-            <th align="right" className="text-nowrap text-right">
+            <th align="right" className="text-right text-nowrap">
               总数量 ≈ 总占比
             </th>
             <th className="min-w-[14em]">解释</th>
@@ -107,7 +107,7 @@ function DiffCountsTable({
               <td align="right" className="text-right">
                 {key === 'Unknown' ? '其它' : key}
               </td>
-              <td align="right" className="text-nowrap text-right">
+              <td align="right" className="text-right text-nowrap">
                 {count} ≈ {((count / total) * 100).toFixed(0)}%
               </td>
               <td>{descriptions[key as keyof typeof descriptions]}</td>

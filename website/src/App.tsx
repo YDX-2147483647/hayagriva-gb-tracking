@@ -16,7 +16,7 @@ function App(): JSX.Element {
   return (
     <>
       <main>
-        <h1 className="mt-8 text-center font-black text-4xl">
+        <h1 className="mt-8 text-center text-4xl font-black">
           Hayagriva对GB/T 7714—2015的支持情况
         </h1>
         <div className="mx-auto w-fit max-w-full px-4 py-8">
